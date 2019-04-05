@@ -4,6 +4,8 @@
 
 對外溝通:
 需要將各式的輸入方是做個一統，便利在Manager中與其他物件之間溝通。好處是所有的運算都放在CalManager內部。對外的溝通規格固定即可。
+用在Manager的UpdateState內。
+要有兩個功能。一個是持續呈現的(GetBodyActivity)。一個是只有答題時的正確性判斷(GetBodyInformation)。最後一個是當觸發了事件，後續的判斷。
 input:Vector3
 output:int
 
