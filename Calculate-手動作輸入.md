@@ -1,4 +1,12 @@
 分成動作類型，抬手角度。
+動作方式定義在TUserAction,
+
+
+對外溝通:
+需要將各式的輸入方是做個一統，便利在Manager中與其他物件之間溝通。好處是所有的運算都放在CalManager內部。對外的溝通規格固定即可。
+input:Vector3
+output:int
+
 
 1. # 抬手角度
 在cal子類中的TAction中分析，在CalManager中呼叫KinectManager.
