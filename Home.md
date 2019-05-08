@@ -7,3 +7,6 @@ system structure
 Trigger to question box, spinning master or etc.
 4. Questionary(string, show how do user do)
 
+
+
+
